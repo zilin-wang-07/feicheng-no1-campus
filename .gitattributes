@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.blend binary
+*.mp4 binary
+*.wav binary
+assets/SHA256SUMS text eol=lf

@@ -1,0 +1,20 @@
+# Release assets and local renders
+assets/*
+!assets/SHA256SUMS
+!assets/README.md
+build/
+renders/
+*.blend?
+*.blend
+*.mp4
+*.wav
+*.dat
+*.zip
+*.7z
+# Local workspace
+.work/
+.env*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
