@@ -16,15 +16,17 @@
 
 ## 观看与下载
 
-[v1.0.0 发行页](https://github.com/zilin-wang-07/feicheng-no1-campus/releases/tag/v1.0.0) 提供以下三个文件。**只看影片，下载第一项即可。** GitHub 的源码压缩包包含建模脚本、说明和预览图，视频与 `.blend` 工程需单独下载。
+[v1.0.0 发行页](https://github.com/zilin-wang-07/feicheng-no1-campus/releases/tag/v1.0.0) 提供以下五个文件。**只看主片，下载第一项即可。** GitHub 的源码压缩包包含建模脚本、说明和预览图，视频与 `.blend` 工程需单独下载。
 
 | 文件 | 内容 | 大小 |
 | --- | --- | ---: |
 | [**campus.mp4**](https://github.com/zilin-wang-07/feicheng-no1-campus/releases/download/v1.0.0/campus.mp4) | 58 秒完整主片，含西看台、足球特写和最后 12 秒雪景，带立体声环境音 | 294.7 MiB |
 | [feicheng.blend](https://github.com/zilin-wang-07/feicheng-no1-campus/releases/download/v1.0.0/feicheng.blend) | Blender 4.5 LTS 工程，含全部机位、灯光、动画与内嵌贴图 | 86.1 MiB |
 | [windows.mp4](https://github.com/zilin-wang-07/feicheng-no1-campus/releases/download/v1.0.0/windows.mp4) | 7 秒无声近景，可观察教学楼两端玻璃随视角变化的反光 | 21.0 MiB |
+| [grandstand.mp4](https://github.com/zilin-wang-07/feicheng-no1-campus/releases/download/v1.0.0/grandstand.mp4) | 11.83 秒西看台与跑道短片，无声 | 46.7 MiB |
+| [snow.mp4](https://github.com/zilin-wang-07/feicheng-no1-campus/releases/download/v1.0.0/snow.mp4) | 12 秒文化路雪夜短片，带环境声 | 90.9 MiB |
 
-主片采用 **2560 × 1088** 宽画幅，24 fps，H.264 视频与 48 kHz AAC 立体声。独立的看台和雪夜短片暂未发布，相关镜头已收录在主片中。
+主片采用 **2560 × 1088** 宽画幅，24 fps，H.264 视频与 48 kHz AAC 立体声。西看台和雪夜的镜头也已收录在主片中。
 
 ## 按时间找镜头
 
@@ -124,7 +126,7 @@ blender -b --factory-startup --disable-autoexec --python-exit-code 1 build/campu
 
 ## 文件校验与素材来源
 
-把已下载的附件保留原名放入 `assets/`，在仓库根目录运行 `python tools/verify_assets.py`。脚本按 [SHA-256 清单](assets/SHA256SUMS)逐项校验，`OK` 表示一致，`SKIP` 表示本地没有该项。清单也收录了尚未单独发布的两段短片，当前无需加 `--all`。导出无声主片或单独音轨的方法见[文件说明](assets/README.md)。
+把已下载的附件保留原名放入 `assets/`，在仓库根目录运行 `python tools/verify_assets.py`。脚本按 [SHA-256 清单](assets/SHA256SUMS)逐项校验，`OK` 表示一致，`SKIP` 表示本地没有该项。如需确认五个附件都已下载且校验通过，运行 `python tools/verify_assets.py --all`。导出无声主片或单独音轨的方法见[文件说明](assets/README.md)。
 
 校园以肥城一中实拍照片、影像和校区标注为复原依据。校门奖牌图集只保留 17 块牌面所需的纹理区域，实拍原件和参考影片未随仓库发布。天空与七组材质来自 Poly Haven，雨痕贴图由 ImageGen 生成。[实景核对与素材清单](docs/production.md)列出了各项来源及适用的授权范围。
 
