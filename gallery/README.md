@@ -2,6 +2,14 @@
 
 # 肥城一中 · 校园影集
 
+[新版导览视频](https://github.com/zilin-wang-07/feicheng-no1-campus/releases/download/v1.1.0/campus-tour.mp4)　·　[49 张原图与离线导览](https://github.com/zilin-wang-07/feicheng-no1-campus/releases/download/v1.1.0/campus-gallery.zip)
+
+[![教学楼内景](room.jpg)](room.jpg)
+
+[教室前排](board.jpg) · [走廊](hall.jpg) · [校门](entrance.jpg) · [教学楼](rain.jpg)
+
+## 原版 18 个镜头
+
 从雨后校门出发，沿文化路天桥走向操场。日落后再回到校门，雪落在梧桐枝上。
 
 [![前庭全景，左侧为钟塔，正前方为教学楼](hero.jpg)](hero.jpg)
